@@ -1,0 +1,31 @@
+{
+  "name": "project",
+  "version": "1.0.0",
+  "description": "/ (root)\r |-- /pages\r |    |-- index.js (wizard onboarding)\r |    |-- admin.js (admin UI)\r |    |-- data.js (data table)\r |    |-- /api\r |          |-- users.js (user POST/GET handlers)\r |          |-- config.js (admin config POST/GET handlers)\r |-- /components\r |    |-- Wizard.js\r |    |-- StepForm.js\r |    |-- AdminConfig.js\r |    |-- DataTable.js\r |-- /lib\r |    |-- db.js (DB connect)\r |    |-- models.js (User/Config models)\r |-- package.json\r |-- README.md",
+  "license": "ISC",
+  "author": "",
+  "main": "index.js",
+  "directories": {
+    "lib": "lib"
+  },
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "dependencies": {
+    "bcryptjs": "^3.0.2",
+    "dotenv": "^17.2.2",
+    "mongodb": "^6.19.0",
+    "mongoose": "^8.18.1",
+    "next": "^15.5.3",
+    "react": "^19.1.1",
+    "react-dom": "^19.1.1"
+  },
+  "devDependencies": {
+    "@types/react": "^19.1.13",
+    "@types/react-dom": "^19.1.9",
+    "typescript": "^5.9.2"
+  }
+}

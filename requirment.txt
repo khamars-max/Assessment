@@ -1,0 +1,9 @@
+next
+react
+react-dom
+mongoose
+bcryptjs
+
+
+to install everything run:
+npm install next react react-dom mongoose bcryptjs
